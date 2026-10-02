@@ -146,7 +146,7 @@ Open the netdisk and download the file matching your device. File names follow t
 ### Install & First Login
 
 1. After downloading, **double-click the installer** (`.dmg` on macOS, `.exe` on Windows).
-2. On first launch after installation you'll be asked to log in — just register an account (**registration code: xsqexjtdi8, limited to 200 users**)
+2. On first launch after installation you'll be asked to log in — just register an account
 
    **Join the group to claim** 🎁 **the complete "Shrimp-Raising Library" tutorial pack** — the OpenClaw beginner's pitfall guide / what to do after installing / the shrimp-raising playbook, the personal knowledge-base building series (3 parts), and the AI Skills workflow packs (Basic + Enhanced) — 8 items in total:
 
