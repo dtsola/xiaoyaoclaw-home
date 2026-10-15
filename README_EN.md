@@ -55,6 +55,54 @@ Many AI assistant apps on the market are built by big companies imagining what "
 
 ---
 
+## Always-On Desktop AI: Floating Orb + Computer Use (v1.0 Headline Feature)
+
+> **No more window-switching, no more commands to remember.** Where the orb is, the AI is — Floating Orb + 13 GUI tools = a full desktop agent.
+
+### Floating Orb
+
+A 72-pixel circular orb sitting anywhere on your desktop. By default it shows the Xiaoyao character avatar. **Hover the orb to auto-expand the panel**, move away to auto-collapse. **Click the orb to pin** — the panel stays open.
+
+![Floating orb + panel](产品文档/产品截图/悬浮球及面板界面.png)
+
+**6 things to configure**:
+
+| Item | Details |
+|---|---|
+| Enable | On by default after install. Toggle off/on in settings — reopening after a toggle triggers an OpenClaw restart window (~10s). |
+| Avatar | 6 presets (point/smile/heart/rice/cheer/cheeks) + custom upload (5MB max, GIF/PNG/WebP) |
+| Language | Chinese / English, synced across the whole stack |
+| **Permission Mode (3 levels)** | **full** = full autonomy / **cautious** = confirm sensitive actions / **readonly** = view-only |
+| Pin | Click orb → 1px cyan border, panel stays |
+| Quit / Restart | Bottom of settings page |
+
+![Orb settings](产品文档/产品截图/悬浮球设置界面.png)
+
+### Computer Use: 13 GUI tools
+
+> Tell the agent what to do — **see the screen, click the mouse, hit the keyboard, open apps, open links**.
+
+| 🟢 See | 🔵 Act | 🟡 Control |
+|---|---|---|
+| Screenshot | Click | Type text |
+| Read window | Scroll | Hotkey |
+| Wait | Drag | Open app |
+|  | Long press | Open link |
+|  |  | Open folder |
+
+> 💡 **macOS first-time use** requires granting "Screen Recording" + "Accessibility" — the orb guides you to System Settings on first panel expand. Windows needs zero extra setup.
+
+### Use Cases
+
+✅ **Good for**: repetitive automation (forms/reports/deploys), multi-app coordination (Feishu→spreadsheets), long multi-step tasks, step-by-step guidance, learning demos
+❌ **Not for**: payment/financial ops, highly sensitive/private content, legally binding actions, irreversible operations, phishing/malware
+
+### Data Flow
+
+All screenshots + operation logs are stored **locally** at `~/.nexu/`. Nothing is uploaded to external servers (except the LLM API you authorize). Fully traceable, fully interruptible — hit the orb's "Stop" button to abort any operation instantly.
+
+---
+
 ## Who It's For
 
 ### 🧑‍💼 Solo Founders / Indie Developers / Entrepreneurs
