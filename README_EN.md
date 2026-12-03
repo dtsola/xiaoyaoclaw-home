@@ -268,7 +268,7 @@ After opening the netdisk link, download the file that matches your machine; fil
 
 **🎁 One month of Pro, on the house**
 
-How to claim: sign in to XiaoyaoClaw, go to Settings → Account & Subscription → click "Have a promo code?" → enter `XY-TRIAL-PRO30` → refresh your entitlements.
+How to claim: sign in to XiaoyaoClaw, go to Settings → Account & Subscription → click "Have a promo code?" → enter `XY-TRIAL-EGCP6R` → refresh your entitlements.
 
 For full pricing and what each tier includes, see the Xiaoyao subscription pricing page: https://sub.xiaoyaosai.com/pricing/xiaoyaoclaw
 
