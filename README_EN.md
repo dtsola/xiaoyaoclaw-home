@@ -266,11 +266,15 @@ After opening the netdisk link, download the file that matches your machine; fil
    - On macOS, if you run into "app is damaged and can't be opened", run: `sudo xattr -rd com.apple.quarantine /Applications/XiaoyaoClaw.app`
 2. On first launch after installation you'll be asked to sign in — just register an account.
 
-**🎁 One month of Pro, on the house**
+**🎁 Try 30 days free, then decide whether to buy**
 
-How to claim: sign in to XiaoyaoClaw, go to Settings → Account & Subscription → click "Have a promo code?" → enter `XY-TRIAL-PRO30` → refresh your entitlements.
+How to claim: sign in to XiaoyaoClaw, go to Settings → Account & Subscription → click "Have a promo code?" → enter `XY-TRIAL-PRO30` → refresh your entitlements to get 30 days of Pro.
 
-For full pricing and what each tier includes, see the Xiaoyao subscription pricing page: https://sub.xiaoyaosai.com/pricing/xiaoyaoclaw
+**Pricing & licensing**
+
+- **One-time purchase**: pay once, keep it forever
+- Pro: 12 months of updates · Lifetime: updates forever
+- Full pricing and tier entitlements: https://sub.xiaoyaosai.com/pricing/xiaoyaoclaw
 
 ![Claim one month of Pro](docs-new/产品文档/产品介绍文档/images/领取专业版.webp)
 

@@ -266,11 +266,15 @@
    - macOS 如碰到「安装已损坏、无法打开」的问题，需运行命令：`sudo xattr -rd com.apple.quarantine /Applications/XiaoyaoClaw.app`
 2. 安装完成后首次启动会要求登录——直接注册账号即可。
 
-**🎁 首次使用，可领取一个月专业版**
+**🎁 先试用 30 天，再决定要不要买断**
 
-领取入口：登录小遥Claw 后，进入 设置 → 账号与订阅 → 点击「有优惠码？」→ 输入优惠码 `XY-TRIAL-PRO30` → 刷新权益，即可获得。
+领取入口：登录小遥Claw 后，进入 设置 → 账号与订阅 → 点击「有优惠码？」→ 输入优惠码 `XY-TRIAL-PRO30` → 刷新权益，即可获得 30 天专业版。
 
-完整定价与各档权益，见小遥订阅定价页：https://sub.xiaoyaosai.com/pricing/xiaoyaoclaw
+**定价与授权**
+
+- **买断制**：一次付费，永久可用
+- 专业版 12 个月更新 · 终身版终身更新
+- 完整定价与各档权益，见定价页：https://sub.xiaoyaosai.com/pricing/xiaoyaoclaw
 
 ![领取一个月专业版](docs-new/产品文档/产品介绍文档/images/领取专业版.webp)
 
