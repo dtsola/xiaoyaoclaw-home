@@ -246,7 +246,7 @@ Once the first agent runs smoothly, hire more agents for different kinds of work
 Installers for all platforms are distributed through Baidu Netdisk and GitHub Releases:
 
 - Baidu Netdisk: https://pan.baidu.com/s/1lDaWjMCRXIT-Sqx9UFjerg?pwd=37ed (code: 37ed)
-- GitHub: https://github.com/dtsola/xiaoyaoclaw-introduction/releases
+- GitHub: https://github.com/dtsola/xiaoyaoclaw-home/releases
 
 **Pick the right installer**
 

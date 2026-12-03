@@ -246,7 +246,7 @@
 所有平台的安装包通过百度网盘与 GitHub Releases 分发：
 
 - 百度网盘：https://pan.baidu.com/s/1lDaWjMCRXIT-Sqx9UFjerg?pwd=37ed （提取码：37ed）
-- GitHub：https://github.com/dtsola/xiaoyaoclaw-introduction/releases
+- GitHub：https://github.com/dtsola/xiaoyaoclaw-home/releases
 
 **怎么选安装包**
 
