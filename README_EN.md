@@ -2,7 +2,7 @@
 
 **English** | [简体中文](README.md)
 
-![XiaoyaoClaw](docs-new/产品文档/产品介绍文档/images/poster-en.png)
+![XiaoyaoClaw](docs-new/产品文档/产品介绍文档/images/poster-en.webp)
 
 ## What It Is
 
@@ -68,13 +68,13 @@ In one sentence: **their agents live in the cloud; yours live on your computer**
 
 **Main console** — your AI team clocks in here every day:
 
-![XiaoyaoClaw main console](docs-new/产品文档/产品介绍文档/images/产品主界面-主控制台-02-英文.png)
+![XiaoyaoClaw main console](docs-new/产品文档/产品介绍文档/images/产品主界面-主控制台-02-英文.webp)
 
 The real, running XiaoyaoClaw main console: on the left, "My agents" holds a team of nine specialized agents; the main area shows live status and connected channel instances — 2 local bots + 7 Feishu bots + 1 WeChat bot online at the same time.
 
 **New session** — pick an agent, assign the work in one sentence:
 
-![New session](docs-new/产品文档/产品介绍文档/images/产品主界面-新建会话.png)
+![New session](docs-new/产品文档/产品介绍文档/images/产品主界面-新建会话.webp)
 
 Pick the agent (天桐 in this screenshot) and a workspace, send the first message, and the task is already running — talking to it is assigning work to an employee.
 
@@ -84,65 +84,65 @@ The screenshots below are demonstration examples:
 
 **Session work area** — what it looks like after you send a message:
 
-![Session work area](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-00-01.png)
+![Session work area](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-00-01.webp)
 
 Agent tree on the left; message stream and input box in the middle.
 
 **Single-agent view** — click one agent in the left sidebar:
 
-![One agent's session list and work area](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-00-02.png)
+![One agent's session list and work area](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-00-02.webp)
 
 That agent's own session list plus the session work area.
 
 **Right panel · document preview** — PDF, Word, and Excel preview in place:
 
-![Right panel: PDF preview](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-01.png)
+![Right panel: PDF preview](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-01.webp)
 
 Code and text files (Markdown, JSON, CSV…) open as an editor, ready to edit in place.
 
 **Right panel · image preview** — generated images shown directly, with zoom to fit:
 
-![Right panel: image preview](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-02.png)
+![Right panel: image preview](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-02.webp)
 
 **Right panel · full screen** — one click to fill the screen and focus on the output:
 
-![Right panel: full screen](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-03.png)
+![Right panel: full screen](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-03.webp)
 
 **Desktop floating orb** — always in a corner of your desktop, click to chat:
 
-![Desktop floating orb](docs-new/产品文档/产品介绍文档/images/产品主界面-桌面悬浮球助手.png)
+![Desktop floating orb](docs-new/产品文档/产品介绍文档/images/产品主界面-桌面悬浮球助手.webp)
 
 What it looks like spread out on the desktop.
 
 **My Work Layouts** — arrange sessions, files, and terminal panels on one screen and save them as your own workbench:
 
-![My Work Layouts](docs-new/产品文档/产品介绍文档/images/产品主界面-桌面端-我的工作布局.png)
+![My Work Layouts](docs-new/产品文档/产品介绍文档/images/产品主界面-桌面端-我的工作布局.webp)
 
 Like this, six sessions on a single screen, watching several task lines at once without interrupting each other; layouts are saved and recalled in one click, and can be dragged out into standalone windows across displays.
 
 **Mobile** — scan to connect and take sessions, approvals, and artifact previews with you:
 
-![Mobile session list](docs-new/产品文档/产品介绍文档/images/产品主界面-手机端-主界面.png)
+![Mobile session list](docs-new/产品文档/产品介绍文档/images/产品主界面-手机端-主界面.webp)
 
 Sessions on your phone are grouped by agent, with in-progress and pending work summarized at the top; open one to send messages, approve actions, and preview artifacts.
 
 **Xiaoyao Link (desktop)** — switch to another linked computer from the top bar and use it as if it were local:
 
-![Xiaoyao Link: switching computers](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-桌面端-01.png)
+![Xiaoyao Link: switching computers](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-桌面端-01.webp)
 
 Click the device switcher at the top and pick any linked computer.
 
-![Xiaoyao Link: operating a managed computer](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-桌面端-02.png)
+![Xiaoyao Link: operating a managed computer](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-桌面端-02.webp)
 
 After switching, the whole workbench belongs to that computer: its agents, sessions, files, and terminal, operated right here.
 
 **Xiaoyao Link (mobile)** — you can switch computers on your phone too:
 
-![Xiaoyao Link: switching from mobile](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-手机端-01.png)
+![Xiaoyao Link: switching from mobile](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-手机端-01.webp)
 
 Pick the computer you want to operate from the device switcher at the top of the phone screen.
 
-![Xiaoyao Link: managed sessions on mobile](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-手机端-02.png)
+![Xiaoyao Link: managed sessions on mobile](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-手机端-02.webp)
 
 What you see afterwards is that computer's session list — open a session and keep the conversation going.
 
@@ -180,7 +180,7 @@ Core pain point: weekly reports, emails, schedules, and documents — research r
 
 In XiaoyaoClaw you don't raise a generalist assistant that "knows a bit of everything". Like running a company, **you hire one specialist agent per kind of work**: engineering to engineering, support to support, operations to operations, content to content. Each agent has its own persona, memory, and skills, with no cross-contamination — **specialized work goes to specialized agents.**
 
-![A specialist team living on your computer](docs-new/产品文档/产品介绍文档/images/agent-team.png)
+![A specialist team living on your computer](docs-new/产品文档/产品介绍文档/images/agent-team.webp)
 
 **Scenario 1 · Engineering agent: code and ship without window-hopping**
 
@@ -223,19 +223,19 @@ Three steps take you from opening the app to talking with your AI assistant (WeC
 
 In the desktop app, go to Settings → Models & Engines, pick an AI provider, and paste an API key. DeepSeek as the example — once the key is saved, switch the default model to deepseek-v4-flash:
 
-![Add a model](docs-new/产品文档/产品介绍文档/images/设置-模型与引擎-模型设置.png)
+![Add a model](docs-new/产品文档/产品介绍文档/images/设置-模型与引擎-模型设置.webp)
 
 **Step 2: Add the WeChat channel**
 
 Back on the home screen, create a new instance for WeChat in the Channels area; a QR-connect dialog appears. Enter a Bot ID (e.g. xiaoyao — it is created automatically if it doesn't exist), then scan the code with WeChat on your phone:
 
-![Add a WeChat channel](docs-new/产品文档/产品介绍文档/images/渠道-添加微信实例-01.png)
+![Add a WeChat channel](docs-new/产品文档/产品介绍文档/images/渠道-添加微信实例-01.webp)
 
 **Step 3: Talk to your assistant**
 
 Open WeChat on your phone and message the bot you just bound — the AI replies right inside WeChat, introducing itself as "powered by XiaoyaoClaw":
 
-![First conversation](docs-new/产品文档/产品介绍文档/images/渠道-添加微信实例-初次对话-02.png)
+![First conversation](docs-new/产品文档/产品介绍文档/images/渠道-添加微信实例-初次对话-02.webp)
 
 ✅ Your AI assistant is up. Connecting Feishu / Slack / Discord and every other channel follows exactly the same flow: **pick a channel → authorize → chat**.
 
@@ -272,10 +272,10 @@ How to claim: sign in to XiaoyaoClaw, go to Settings → Account & Subscription 
 
 For full pricing and what each tier includes, see the Xiaoyao subscription pricing page: https://sub.xiaoyaosai.com/pricing/xiaoyaoclaw
 
-![Claim one month of Pro](docs-new/产品文档/产品介绍文档/images/领取专业版.png)
+![Claim one month of Pro](docs-new/产品文档/产品介绍文档/images/领取专业版.webp)
 
 **User community & feedback group**
 
 The XiaoyaoClaw community and feedback group — product feedback, usage questions, feature suggestions (for users):
 
-![XiaoyaoClaw product community group](docs-new/产品文档/产品介绍文档/images/小遥Claw产品交流群.png)
+![XiaoyaoClaw product community group](docs-new/产品文档/产品介绍文档/images/小遥Claw产品交流群.webp)
