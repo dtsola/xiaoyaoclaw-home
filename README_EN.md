@@ -2,210 +2,280 @@
 
 **English** | [简体中文](README.md)
 
-![XiaoyaoClaw](运营文档/产品宣传图.png)
+![XiaoyaoClaw](docs-new/产品文档/产品介绍文档/images/poster-en.png)
+
+## What It Is
+
+**XiaoyaoClaw: your Personal Agent — an AI assistant installed on your own computer.**
+
+XiaoyaoClaw is a better way to do a whole team's work alone: a desktop-first, local Personal Agent platform. One installer, one icon, one sign-in — and you have an AI team living inside your own computer. Each agent has its own persona, memory, and skills, specialized for its job; everyday work goes to the built-in engine, hard problems go to the Claude Code coding engine. Deploy them to nine major IM platforms at once — Feishu, WeChat, WeCom, DingTalk, QQ, Slack, Discord, Telegram, WhatsApp — so they can really read spreadsheets, check calendars, create tasks, and write issues, not just chat. Away from your desk, scan a QR code on your phone to remotely drive sessions and approvals; across multiple computers, switch machines with one click via Xiaoyao Link.
+
+### Core Capabilities
+
+**① Lives on your own computer**
+
+Local-first: configs, chat history, and API keys all stay on your machine; models run on your own keys (BYOK). Your data never leaves the computer.
+
+**② One app, two engines**
+
+The built-in engine handles everyday work: conversation, reading and writing files, multi-step tasks. Coding agents connect to the Claude Code engine to write code, fix bugs, run the terminal, and pass Git review inside your project. Pick the engine per agent — each does its own specialty.
+
+**③ Reaches every channel, and works on its own**
+
+One app connects 9 major IMs, with multiple instances per platform in parallel; the Skill Center and MCP extend capabilities on demand; scheduled tasks keep it working when nobody is watching.
+
+And that's far from everything:
+
+- **Specialized agents**: every agent has its own persona, context, and session tree, with no cross-contamination; groups, pins, and bulk management — like running a real team
+- **A real workbench**: session tabs, file tree, Git change review, built-in terminal, built-in browser — the full toolkit for getting work done
+- **My Work Layouts**: arrange sessions, files, and terminal panels into split layouts and save them as your own workbench, recalled in one click; layouts can be dragged out into standalone windows across screens and restored after a restart
+- **Model freedom**: bring your own keys (OpenAI / Anthropic / Google…), add custom providers; set a default model per agent, switch models in-session, tune reasoning effort — one click in the UI and it takes effect
+- **Skills & MCP**: one-click install and uninstall in the Skill Center, or import custom skills from GitHub; manage local or remote MCP servers visually to bring Feishu spreadsheets, calendars, and GitHub into the conversation
+- **Computer Use**: give agents the ability to operate your computer — one master switch plus permission tiers, so they can click, fill in forms, and drive desktop apps for you
+- **Automation**: scheduled tasks run on time; run history is browsable; completion or failure raises a system notification that jumps straight to the result
+- **Desktop floating orb**: always in a corner of your desktop, click to chat, draggable and hideable; hold to talk and speech becomes text
+- **Mobile**: scan to connect and take sessions, approvals, and artifact previews with you
+- **Xiaoyao Link**: computers link and trust each other; from one computer or your phone, use another linked computer's XiaoyaoClaw as if it were right there — sessions, files, terminal, and settings all included
+
+All of it serves one idea: **specialized work goes to specialized agents.**
+
+## How It Compares
+
+XiaoyaoClaw's peers aren't a single product but four kinds of tools that each cover one slice: cloud Personal Agents, coding tools, AI chat clients, and automation platforms. Put them on the same chart and the differences are plain:
+
+| Capability | XiaoyaoClaw | Cloud Personal Agent | Coding Tools | AI Chat Clients | Automation Platforms |
+|---|---|---|---|---|---|
+| Runs on your own computer; data and keys never leave it | ✅ | — Runs in the vendor's cloud | ✅ | ✅ | ◐ Self-hosting needs ops |
+| Multiple specialized agents (own persona / memory / session tree) | ✅ | ◐ | — | ◐ Many sessions, not many roles | ◐ Many workflows |
+| Dual engines: daily assistant + Claude Code | ✅ | ◐ Leans lifestyle | ◐ Coding only | — Chat only | — |
+| BYOK: your own model keys + hot switching | ✅ | — Vendor models only | ◐ | ✅ | ◐ |
+| 9 major IM channels (WeChat / WeCom / DingTalk / Feishu / QQ / Slack…) | ✅ | ◐ | — | — | ◐ Wire it up yourself |
+| Multiple instances per platform (several Feishu bots in parallel) | ✅ | — | — | — | ◐ |
+| Skill Center + import custom skills from GitHub + MCP | ✅ | ◐ | ◐ | ◐ | ◐ Plugin ecosystems |
+| Scheduled tasks that work unattended | ✅ | ◐ | — | — | ✅ |
+| A real workbench: terminal / Git review / files / built-in browser | ✅ | ◐ | ✅ | — | — |
+| My Work Layouts: multi-panel splits, detachable windows | ✅ | — | ◐ Split panes inside the editor | — | — |
+| Approval cards on risky operations — you have the final say | ✅ | ◐ | ◐ | — | — |
+| Computer Use: agents operate your computer directly | ✅ Master switch + permission tiers | ◐ It drives the vendor's cloud machine | ◐ Terminal only | — | — |
+| Mobile: remote sessions / approvals / artifact preview | ✅ | ◐ | — | ◐ | — |
+| Desktop floating orb: chat on tap, hold to talk | ✅ | — | — | — | — |
+| Multiple computers linked (Xiaoyao Link) | ✅ | — | — | — | ◐ Build it yourself |
+| Start free; everything unlocked, only quantities capped | ✅ | — Monthly subscription | ◐ | ✅ | ◐ |
+
+✅ Full support · ◐ Partial or limited · — Not supported
+
+In one sentence: **their agents live in the cloud; yours live on your computer** — and you don't have to juggle four kinds of tools: chat, code, channels, and automation all live in one app.
+
+**Main console** — your AI team clocks in here every day:
+
+![XiaoyaoClaw main console](docs-new/产品文档/产品介绍文档/images/产品主界面-主控制台-02-英文.png)
+
+The real, running XiaoyaoClaw main console: on the left, "My agents" holds a team of nine specialized agents; the main area shows live status and connected channel instances — 2 local bots + 7 Feishu bots + 1 WeChat bot online at the same time.
+
+**New session** — pick an agent, assign the work in one sentence:
+
+![New session](docs-new/产品文档/产品介绍文档/images/产品主界面-新建会话.png)
+
+Pick the agent (天桐 in this screenshot) and a workspace, send the first message, and the task is already running — talking to it is assigning work to an employee.
 
 ---
-## User Community & Feedback Group
 
-Scan the QR code to join the **Xiaoyao AI · XiaoyaoClaw Product Community** — product feedback, usage discussions, and feature suggestions (for users).
+The screenshots below are demonstration examples:
 
-![Xiaoyao AI XiaoyaoClaw Product Community](运营文档/小遥Claw产品交流群图.png)
+**Session work area** — what it looks like after you send a message:
 
----
+![Session work area](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-00-01.png)
 
-## Introduction
+Agent tree on the left; message stream and input box in the middle.
 
-**XiaoyaoClaw is a desktop-first, local AI assistant management platform.**
+**Single-agent view** — click one agent in the left sidebar:
 
-Put an AI assistant on your own computer — one installer, one icon, one QR-code login, and you can deploy the same AI assistant to multiple instant messaging platforms at once: Feishu (Lark), Slack, Discord, WeChat, Telegram, DingTalk, QQ, WeCom (Enterprise WeChat), WhatsApp, and more. It can actually read Feishu spreadsheets, check calendars, create tasks, and write issues — a real AI assistant for your daily work.
+![One agent's session list and work area](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-00-02.png)
 
-### What Makes Us Different
+That agent's own session list plus the session work area.
 
-| Other AI assistant tools | XiaoyaoClaw |
-|-----------------|-------------|
-| Data is uploaded to the cloud and controlled by someone else | **Local-first**: configs, chat history, and API keys all stay on your computer |
-| Every platform needs its own login and its own subscription | One app connects 9 major IMs — **one subscription covers them all** |
-| Feishu only allows one app; multiple teams mean multiple accounts | **Multiple instances per platform** — run 6 Feishu bots in parallel |
-| The AI can only talk, not get things done | Built-in **Skill Center**: the AI reads spreadsheets, checks calendars, creates tasks, writes issues |
-| Switching models means editing config files | **Hot-swappable models** — one click in the UI, effective immediately |
+**Right panel · document preview** — PDF, Word, and Excel preview in place:
 
-![XiaoyaoClaw main UI](产品文档/产品截图/主界面.png)
+![Right panel: PDF preview](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-01.png)
 
-> The screenshot above is the real, running XiaoyaoClaw main console: on the left is the chat & session navigation (24 skills loaded); the main area shows the current bot status (`xiaoyaoclaw` / `deepseek-v4-flash` / 368 messages today), 1 connected WeChat instance and 6 Feishu instances, plus the recent activity stream.
+Code and text files (Markdown, JSON, CSV…) open as an editor, ready to edit in place.
 
----
+**Right panel · image preview** — generated images shown directly, with zoom to fit:
 
-## Why I Can Say All This: I'm the Developer, and a Heavy User
+![Right panel: image preview](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-02.png)
 
-I am both its developer and its user:
+**Right panel · full screen** — one click to fill the screen and focus on the output:
 
-- I've been using it **every day throughout development**, for several months straight;
-- It went through a one-month private beta — every feature was polished through real usage;
-- If you run into any problem, you can **talk to me, the developer, directly** — no support bots, no ticket system. The person on the other end is the one who wrote the code.
+![Right panel: full screen](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-03.png)
 
-### The Fundamental Difference from Big-Tech Apps
+**Desktop floating orb** — always in a corner of your desktop, click to chat:
 
-Many AI assistant apps on the market are built by big companies imagining what "office workers" need — the developers themselves may never use the product; requirements come from surveys and guesswork. Every feature of XiaoyaoClaw, however, is something I use every day as a real user:
+![Desktop floating orb](docs-new/产品文档/产品介绍文档/images/产品主界面-桌面悬浮球助手.png)
 
-- I know which scenarios are real pain points and which are merely pseudo-needs;
-- I know whether a feature works well — not from dashboards and reports, but from whether it feels right in my own hands;
-- A different depth of usage makes a different product.
+What it looks like spread out on the desktop.
 
-**In one sentence: others build it "for you to use"; I build it "for myself to use — and you're welcome to use it too."**
+**My Work Layouts** — arrange sessions, files, and terminal panels on one screen and save them as your own workbench:
 
----
+![My Work Layouts](docs-new/产品文档/产品介绍文档/images/产品主界面-桌面端-我的工作布局.png)
 
-## Always-On Desktop AI: Floating Orb + Computer Use (v1.0 Headline Feature)
+Like this, six sessions on a single screen, watching several task lines at once without interrupting each other; layouts are saved and recalled in one click, and can be dragged out into standalone windows across displays.
 
-> **No more window-switching, no more commands to remember.** Where the orb is, the AI is — Floating Orb + 13 GUI tools = a full desktop agent.
+**Mobile** — scan to connect and take sessions, approvals, and artifact previews with you:
 
-### Floating Orb
+![Mobile session list](docs-new/产品文档/产品介绍文档/images/产品主界面-手机端-主界面.png)
 
-A 72-pixel circular orb sitting anywhere on your desktop. By default it shows the Xiaoyao character avatar. **Hover the orb to auto-expand the panel**, move away to auto-collapse. **Click the orb to pin** — the panel stays open.
+Sessions on your phone are grouped by agent, with in-progress and pending work summarized at the top; open one to send messages, approve actions, and preview artifacts.
 
-![Floating orb + panel](产品文档/产品截图/悬浮球及面板界面.png)
+**Xiaoyao Link (desktop)** — switch to another linked computer from the top bar and use it as if it were local:
 
-**6 things to configure**:
+![Xiaoyao Link: switching computers](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-桌面端-01.png)
 
-| Item | Details |
-|---|---|
-| Enable | On by default after install. Toggle off/on in settings — reopening after a toggle triggers an OpenClaw restart window (~10s). |
-| Avatar | 6 presets (point/smile/heart/rice/cheer/cheeks) + custom upload (5MB max, GIF/PNG/WebP) |
-| Language | Chinese / English, synced across the whole stack |
-| **Permission Mode (3 levels)** | **full** = full autonomy / **cautious** = confirm sensitive actions / **readonly** = view-only |
-| Pin | Click orb → 1px cyan border, panel stays |
-| Quit / Restart | Bottom of settings page |
+Click the device switcher at the top and pick any linked computer.
 
-![Orb settings](产品文档/产品截图/悬浮球设置界面.png)
+![Xiaoyao Link: operating a managed computer](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-桌面端-02.png)
 
-### Computer Use: 13 GUI tools
+After switching, the whole workbench belongs to that computer: its agents, sessions, files, and terminal, operated right here.
 
-> Tell the agent what to do — **see the screen, click the mouse, hit the keyboard, open apps, open links**.
+**Xiaoyao Link (mobile)** — you can switch computers on your phone too:
 
-| 🟢 See | 🔵 Act | 🟡 Control |
-|---|---|---|
-| Screenshot | Click | Type text |
-| Read window | Scroll | Hotkey |
-| Wait | Drag | Open app |
-|  | Long press | Open link |
-|  |  | Open folder |
+![Xiaoyao Link: switching from mobile](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-手机端-01.png)
 
-> 💡 **macOS first-time use** requires granting "Screen Recording" + "Accessibility" — the orb guides you to System Settings on first panel expand. Windows needs zero extra setup.
+Pick the computer you want to operate from the device switcher at the top of the phone screen.
 
-### Use Cases
+![Xiaoyao Link: managed sessions on mobile](docs-new/产品文档/产品介绍文档/images/产品主界面-小遥互联-手机端-02.png)
 
-✅ **Good for**: repetitive automation (forms/reports/deploys), multi-app coordination (Feishu→spreadsheets), long multi-step tasks, step-by-step guidance, learning demos
-❌ **Not for**: payment/financial ops, highly sensitive/private content, legally binding actions, irreversible operations, phishing/malware
+What you see afterwards is that computer's session list — open a session and keep the conversation going.
 
-### Data Flow
+## Why Choose This Product
 
-All screenshots + operation logs are stored **locally** at `~/.nexu/`. Nothing is uploaded to external servers (except the LLM API you authorize). Fully traceable, fully interruptible — hit the orb's "Stop" button to abort any operation instantly.
+I am the developer, and also a heavy user:
 
----
+- I have used it every day throughout development, for more than half a year now;
+- It went through a private beta — every feature was polished through real usage;
+- If you hit any problem, you can talk to me, the developer, directly: no support bot, no ticket system. The person on the other end is the one writing the code.
+
+The essential difference from big-tech apps: many AI assistants on the market were built by big companies imagining what users need, standing in the shoes of an "office worker" — the developers themselves may never use the product, and requirements come from surveys and guesswork. Every feature of XiaoyaoClaw is something I use every day as a real user: I know which scenarios are real pain points and which are merely pseudo-needs; I don't judge a feature from dashboards — I judge whether it feels right in my own hands.
+
+In one sentence: **others build it "for you to use"; I build it "for myself, and you're welcome to use it too."**
 
 ## Who It's For
 
-### 🧑‍💼 Solo Founders / Indie Developers / Entrepreneurs
-Core pain points: **customer maintenance & acquisition** (omnichannel support, community operations) + **product building & delivery** (requirement tracking, dev collaboration). They want a single AI assistant connected to every customer channel — Feishu / Slack / WeChat / Discord — while it also helps handle GitHub Issues and PR drafts. Once these **real workflows run smoothly, they settle into reusable, repeatable workflows** you can simply invoke the next time — freeing the saved time for the product itself.
+**🧑‍💼 Solo Companies / Indie Founders / Indie Product Builders**
 
-### 🎨 Content Creators / Media Teams
-The full pipeline of **topic hunting → content creation → scheduling → multi-platform distribution → data collection**. They want AI collaborating directly inside their creative toolchain, automating the repetitive steps of every stage so people can focus on creating.
+Core pain point: one person carrying every role — customer maintenance and acquisition (multi-channel support, community operations) plus product building and delivery (requirement tracking, dev collaboration). Use XiaoyaoClaw to put the same AI assistant into every customer channel at once — Feishu / Slack / WeChat / Discord — while it also helps with GitHub Issues and PR drafts. Once these real workflows run smoothly, they settle into repeatable playbooks you can invoke next time — and the time you save goes back into the product itself.
 
-### 📊 Product Managers / Internet Operators
-Daily work is dominated by **repetitive processes**: drafting PRDs, categorizing user feedback, debating requirement priorities, compiling reports, reviewing campaign data. They want AI to run these inside the Feishu / DingTalk / WeCom they already use, so they can focus on product judgment and strategy.
+**🎨 Side Hustlers & Content Creators / Media Teams**
 
-### 💼 Office Workers / Efficiency-Focused Users
-Regular employees who want to speed up both **daily office work** (weekly reports / emails / schedules / tasks / docs) and **daily learning** (research reports / papers / notes). They want AI as an assistant right inside the Feishu / WeChat / DingTalk / WeCom they already use: one-sentence weekly reports, automatic key-point extraction from research reports, cross-IM history search — upgrading everyday **bookmarks, notes, and chat history into a searchable knowledge system** you can actually find things in later. And they don't want to learn yet another new tool just for AI, let alone let company data go into a SaaS.
+Core pain point: topic → creation → scheduling → multi-platform distribution → data collection, the whole loop run by one person. Let AI collaborate directly inside your creative toolchain and automate the repetitive steps at each stage — people focus on creating, agents run the process.
 
----
+**📊 Product Managers / Internet Operators**
 
-## Use Scenarios
+Core pain point: days consumed by repetitive processes — PRD drafting, user feedback triage, requirement prioritization, report compilation, campaign retrospectives. Let AI run these inside the Feishu / DingTalk / WeCom you already use — people focus on judgment and strategy; documents and organization go to agents.
 
-### Scenario 1 · A Solo Company's "Every Customer Channel Open"
-An indie developer's customers are scattered across Feishu / WeChat / Slack / Discord. With XiaoyaoClaw, **create one bot, configure an instance for each channel**, and all customer inquiries converge into a single timeline in the main console — no more switching back and forth, nothing gets missed.
+**💼 Office Workers / Efficiency-Minded Users**
 
-### Scenario 2 · A Solo Company's "Dev Collaboration That Never Drops"
-You maintain a GitHub repo plus a Feishu work group. The bot enables the **`gh-issues` + `coding-agent` skills** — GitHub Issues roll up into the bot console, the AI drafts PR descriptions, and developers only fill in the implementation points.
+Core pain point: weekly reports, emails, schedules, and documents — research reports, papers, and notes — all need to move faster, but you don't want to learn yet another tool for AI, and company data certainly can't go into a SaaS. Let AI work as your assistant right inside the Feishu / WeChat / DingTalk / WeCom you already use: weekly reports in one sentence, key points extracted from research reports automatically, historical messages searched across IMs — bookmarks, notes, and chat history upgraded into a searchable knowledge base you can actually find things in later.
 
-### Scenario 3 · A Creator's "From Idea to Distribution in One Flow"
-A creative team on a workday. The bot is bound to the creative work group and enables the Feishu collaboration skill set (**Sheets / Calendar / Docs**) — **one sentence of inspiration in the group gets organized into the topic bank in a Feishu sheet, drafting is assisted, first-draft schedules are pushed to the calendar, and post-publish data flows back into the same sheet**. People focus on the creating itself.
+## Typical Use Cases
 
-### Scenario 4 · A PM / Operator's "Feedback Triage + Docs That Land"
-A PM is bombarded daily by user feedback from a dozen groups, and after every campaign still has to write the retrospective and draft the PRD. The bot joins the product feedback groups and enables the **`deep-research` skill** — the AI categorizes and organizes the feedback; after a campaign, the AI drafts the retro doc and pushes it to Feishu; the PRD skeleton is drafted by the AI, and the PM only edits the judgment calls.
+In XiaoyaoClaw you don't raise a generalist assistant that "knows a bit of everything". Like running a company, **you hire one specialist agent per kind of work**: engineering to engineering, support to support, operations to operations, content to content. Each agent has its own persona, memory, and skills, with no cross-contamination — **specialized work goes to specialized agents.**
 
-### Scenario 5 · An Office Worker's "Chores and Learning, Both Faster"
-A regular employee's daily high-frequency routine. The bot binds **Feishu + WeCom + WeChat**:
-- **Daily office work**: on the weekend, one sentence and the AI produces the weekly report (summarizing Feishu / emails / group messages); schedule-conflict reminders; search for any historic message across IMs, anytime.
-- **Daily learning**: the AI extracts key points from research reports / papers; notes are archived automatically.
+![A specialist team living on your computer](docs-new/产品文档/产品介绍文档/images/agent-team.png)
 
----
+**Scenario 1 · Engineering agent: code and ship without window-hopping**
 
-## Quick Start (WeChat Example)
+An indie developer maintains their own project. Hire an engineering agent and point the coding engine at the project workspace: have it write code, fix bugs, and run tests right in the session; artifacts preview in the right panel and can be edited and saved; changes go through Git review before commit, with context intact from start to finish. Being away from the desk doesn't stop it — give instructions in Feishu / WeChat, it keeps working in the background, and anything uncertain surfaces as an approval card for you to tap.
 
-Just three steps take you from opening the app to chatting with your AI assistant.
+**Scenario 2 · Support agent: every customer channel open**
 
-### Step 1: Add a Model
+A solo company's customers are scattered across Feishu / WeChat / Slack / Discord. Hire a support agent with a matching instance per channel (a platform can run several), and every customer inquiry lands on one timeline in the console — no switching back and forth, nothing missed. It answers common questions on its own, and anything uncertain becomes an approval card for you: you're the boss, the final call is yours. At night it holds the line; during the day you approve in batches.
 
-In the desktop app, go to **Settings → AI Model Providers**, pick an AI provider and enter its API key. Here we use **DeepSeek** as the example — after filling in the key, switch the default model to `deepseek-v4-flash`:
+**Scenario 3 · Operations agent: an operations brief every morning**
 
-![Settings - Model settings](产品文档/产品截图/设置-模型设置.png)
+A scheduled task runs on its own: the operations agent summarizes yesterday's messages, open tasks, and workspace file changes into a report file in the workspace — in the morning you only read what it delivered, and from wherever you are, your phone shows the results and lets you approve actions.
 
-### Step 2: Add a WeChat Channel
+**Scenario 4 · Content agent: one agent per stage**
 
-Back on the home page, create a new instance for "WeChat" in the Channels area; a QR-code connection dialog pops up. Enter the Bot ID (e.g. `xiaoyao` — auto-created if it doesn't exist), then scan the code with WeChat on your phone:
+A creator team's workday. The content agent splits by stage: watch sources and trends and produce a topic list, take a topic and draft and iterate, rewrite into several versions for each platform's style, and draft replies for common questions in comments and DMs for you to approve — each stage has its own context, so source material doesn't pollute writing voice and support scripts don't pollute topic judgment. Publishing is a button you press yourself; the drafts are already done.
 
-![Channel - Add WeChat instance](产品文档/产品截图/渠道-添加微信实例-01.png)
+**Scenario 5 · The whole team: engineering, support, and operations each in their lane**
 
-### Step 3: Chat with Your AI Assistant
+Once the business is running, hire agents by role the way you hire people: the engineering agent on Feishu running the coding engine; the support agent on WeChat, answering automatically plus approval cards; the operations agent running scheduled tasks, delivering reports and reviews. Different identities, different contexts, each on its own channels, no cross-contamination — **my agents are the org chart, and approval cards are the signature.**
 
-Open WeChat on your phone and send a message to the bot you just bound — the AI assistant's reply arrives right in WeChat, introducing itself as "powered by XiaoyaoClaw":
+**Extended scenario · Product managers / Internet operators: feedback triage and documents that land**
 
-![First conversation](产品文档/产品截图/渠道-添加微信实例-初次对话-02.png)
+A PM is buried by user feedback across a dozen groups every day, and after a campaign still has a retrospective and a PRD to write. Connect the product feedback group to XiaoyaoClaw, and use skills and MCP to bring Feishu spreadsheets / calendars / documents into the conversation: feedback is categorized into a spreadsheet by theme; retrospectives are drafted when a campaign ends; the PRD gets a skeleton first, and the PM only adjusts the judgment calls.
 
-> ✅ **Your AI assistant is up and running.** Connecting Feishu / Slack / Discord and other channels works exactly the same way: pick a channel → scan → chat.
+**Extended scenario · Office workers / efficiency-minded users: chores and learning, both faster**
 
----
+The high-frequency daily routine of a regular employee. XiaoyaoClaw binds Feishu + WeCom + WeChat:
 
-## More Scenarios, One Click to Copy
+- **Daily office work**: a one-sentence weekly report on the weekend (pulled from Feishu / email / group messages); schedule-conflict reminders; anytime, search a historical message across IMs.
+- **Daily learning**: have AI extract key points from research reports and papers; notes archive themselves — bookmarks, notes, and chat history become a searchable knowledge base you can find things in later.
 
-The 3 steps above only demonstrate the **WeChat** path. XiaoyaoClaw + the Shrimp-Raising Library also ships with **8+ ready-to-use, high-value scenarios** — customer response / dev collaboration / content creation / knowledge building / office speed-up / learning digestion. Pick one to run first, then expand once it runs smoothly.
+This way of working isn't only for one person: small teams of up to ten people and micro-businesses can use it the same way — multiple instances across WeCom / DingTalk / Feishu in parallel, with who may use which channel and which actions need approval all in your hands.
 
----
+## Quick Start: Start With Your First Agent
+
+Three steps take you from opening the app to talking with your AI assistant (WeChat shown as the example).
+
+**Step 1: Add a model**
+
+In the desktop app, go to Settings → Models & Engines, pick an AI provider, and paste an API key. DeepSeek as the example — once the key is saved, switch the default model to deepseek-v4-flash:
+
+![Add a model](docs-new/产品文档/产品介绍文档/images/设置-模型与引擎-模型设置.png)
+
+**Step 2: Add the WeChat channel**
+
+Back on the home screen, create a new instance for WeChat in the Channels area; a QR-connect dialog appears. Enter a Bot ID (e.g. xiaoyao — it is created automatically if it doesn't exist), then scan the code with WeChat on your phone:
+
+![Add a WeChat channel](docs-new/产品文档/产品介绍文档/images/渠道-添加微信实例-01.png)
+
+**Step 3: Talk to your assistant**
+
+Open WeChat on your phone and message the bot you just bound — the AI replies right inside WeChat, introducing itself as "powered by XiaoyaoClaw":
+
+![First conversation](docs-new/产品文档/产品介绍文档/images/渠道-添加微信实例-初次对话-02.png)
+
+✅ Your AI assistant is up. Connecting Feishu / Slack / Discord and every other channel follows exactly the same flow: **pick a channel → authorize → chat**.
+
+Once the first agent runs smoothly, hire more agents for different kinds of work — support, engineering, content, knowledge, office — each with their own lane. That's how XiaoyaoClaw is meant to be used: **one person, one team.**
 
 ## CTA · Try It Now
 
-Installers for all platforms are distributed via Baidu Netdisk:
+Installers for all platforms are distributed through Baidu Netdisk and GitHub Releases:
 
-- **Link**: <https://pan.baidu.com/s/1H3PrTdp0ShBe7upnAO12mQ>
-- **Code**: `7z69`
+- Baidu Netdisk: https://pan.baidu.com/s/1lDaWjMCRXIT-Sqx9UFjerg?pwd=37ed (code: 37ed)
+- GitHub: https://github.com/dtsola/xiaoyaoclaw-introduction/releases
 
-### Choosing the Right Installer
+**Pick the right installer**
 
-Open the netdisk and download the file matching your device. File names follow this format:
+After opening the netdisk link, download the file that matches your machine; file names follow this pattern:
 
-| Device | File name format | Example |
-|------|-----------|------|
-| macOS · Apple Silicon (M-series chips) | `XiaoyaoClaw-{version}-arm64.dmg` | `XiaoyaoClaw-1.0.11-arm64.dmg` |
-| macOS · Intel chips | `XiaoyaoClaw-{version}-x64.dmg` | `XiaoyaoClaw-1.0.11-x64.dmg` |
-| Windows · 10/11 x64 | `XiaoyaoClaw-Setup-{version}.exe` | `XiaoyaoClaw-Setup-1.0.11.exe` |
+| Device | File name pattern | Example |
+|---|---|---|
+| macOS · Apple Silicon (M-series chips) | XiaoyaoClaw-{version}-arm64.dmg | XiaoyaoClaw-1.0.45-arm64.dmg |
+| macOS · Intel chips | XiaoyaoClaw-{version}-x64.dmg | XiaoyaoClaw-1.0.45-x64.dmg |
+| Windows · 10/11 x64 | XiaoyaoClaw-Setup-{version}.exe | XiaoyaoClaw-Setup-1.0.45.exe |
 
-> 💡 **How to tell which chip your Mac has**: click the  menu at the top-left corner → "About This Mac" → look at the "Chip" line — `Apple M1/M2/M3/...` means Apple Silicon; anything starting with `Intel` is an Intel chip.
+💡 How to tell which Mac chip you have: Apple menu in the top-left → "About This Mac" → look at the "Chip" line — Apple M1/M2/M3/... means Apple Silicon; Intel means an Intel chip.
 
-### Install & First Login
+**Install and first sign-in**
 
-1. After downloading, **double-click the installer** (`.dmg` on macOS, `.exe` on Windows).
-2. On first launch after installation you'll be asked to log in — just register an account
+1. Double-click the installer once it's downloaded (a .dmg on macOS, an .exe on Windows).
+   - On macOS, if you run into "app is damaged and can't be opened", run: `sudo xattr -rd com.apple.quarantine /Applications/XiaoyaoClaw.app`
+2. On first launch after installation you'll be asked to sign in — just register an account.
 
-   **Join the group to claim** 🎁 **the complete "Shrimp-Raising Library" tutorial pack** — the OpenClaw beginner's pitfall guide / what to do after installing / the shrimp-raising playbook, the personal knowledge-base building series (3 parts), and the AI Skills workflow packs (Basic + Enhanced) — 8 items in total:
+**🎁 One month of Pro, on the house**
 
-   ![Shrimp-Raising Library](产品文档/产品截图/xiaoyaoclaw-养虾资料库.png)
+How to claim: sign in to XiaoyaoClaw, go to Settings → Account & Subscription → click "Have a promo code?" → enter `XY-TRIAL-PRO30` → refresh your entitlements.
 
-   **AI Skills Workflow Pack · Basic** (13 categorized workflow packs):
+For full pricing and what each tier includes, see the Xiaoyao subscription pricing page: https://sub.xiaoyaosai.com/pricing/xiaoyaoclaw
 
-   ![Skills Basic](产品文档/产品截图/xiaoyaoclaw-养虾资料库-Skills基础版.png)
+![Claim one month of Pro](docs-new/产品文档/产品介绍文档/images/领取专业版.png)
 
-   **AI Skills Workflow Pack · Enhanced** (7 advanced workflow packs):
+**User community & feedback group**
 
-   ![Skills Enhanced](产品文档/产品截图/xiaoyaoclaw-养虾资料库-Skills增强版.png)
+The XiaoyaoClaw community and feedback group — product feedback, usage questions, feature suggestions (for users):
 
----
+![XiaoyaoClaw product community group](docs-new/产品文档/产品介绍文档/images/小遥Claw产品交流群.png)
