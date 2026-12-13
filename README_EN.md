@@ -27,6 +27,7 @@ One app connects 9 major IMs, with multiple instances per platform in parallel; 
 And that's far from everything:
 
 - **Specialized agents**: every agent has its own persona, context, and session tree, with no cross-contamination; groups, pins, and bulk management — like running a real team
+- **Multi-agent orchestration**: in one session, `@`-mention several agents and split the work across them in parallel; live progress sits at the top of the session and results are summarized at the end — local or linked computers alike
 - **A real workbench**: session tabs, file tree, Git change review, built-in terminal, built-in browser — the full toolkit for getting work done
 - **My Work Layouts**: arrange sessions, files, and terminal panels into split layouts and save them as your own workbench, recalled in one click; layouts can be dragged out into standalone windows across screens and restored after a restart
 - **Model freedom**: bring your own keys (OpenAI / Anthropic / Google…), add custom providers; set a default model per agent, switch models in-session, tune reasoning effort — one click in the UI and it takes effect
@@ -47,6 +48,7 @@ XiaoyaoClaw's peers aren't a single product but four kinds of tools that each co
 |---|---|---|---|---|---|
 | Runs on your own computer; data and keys never leave it | ✅ | — Runs in the vendor's cloud | ✅ | ✅ | ◐ Self-hosting needs ops |
 | Multiple specialized agents (own persona / memory / session tree) | ✅ | ◐ | — | ◐ Many sessions, not many roles | ◐ Many workflows |
+| Multi-agent orchestration: @-mention, split, dispatch in parallel, summarize in one session | ✅ Multi-task parallel, local or linked computers | ◐ | ◐ Subagents | — | ◐ Parallel workflows |
 | Dual engines: daily assistant + Claude Code | ✅ | ◐ Leans lifestyle | ◐ Coding only | — Chat only | — |
 | BYOK: your own model keys + hot switching | ✅ | — Vendor models only | ◐ | ✅ | ◐ |
 | 9 major IM channels (WeChat / WeCom / DingTalk / Feishu / QQ / Slack…) | ✅ | ◐ | — | — | ◐ Wire it up yourself |
@@ -93,6 +95,12 @@ Agent tree on the left; message stream and input box in the middle.
 ![One agent's session list and work area](docs-new/产品文档/产品介绍文档/images/产品主界面-会话工作界面-00-02.webp)
 
 That agent's own session list plus the session work area.
+
+**Multi-agent orchestration** — in one session, assign the work to several agents at once:
+
+![Multi-agent orchestration](docs-new/产品文档/产品介绍文档/images/产品主界面-多智能体编排.webp)
+
+`@`-mention agents in the input box (from this machine or from a linked computer); the coordinator breaks the task down and dispatches it in parallel, the top of the session shows live progress and status for every subtask, and results are summarized back into the conversation when they finish. Several tasks run at once, each agent's context stays separate, and anything risky still raises an approval card for you to sign off.
 
 **Right panel · document preview** — PDF, Word, and Excel preview in place:
 
